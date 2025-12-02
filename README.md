@@ -24,15 +24,16 @@ No frontend/UI included.
 
 ```bash
 git clone <repo-url>
-cd Flash-Sale-Task-Mohamed-Gad
+cd laravel-flash-sale-checkout
 ````
 
 ### 2. Make `.env` and update Next: 
-
-``` Make
+**make .env**
+```
  cp .env.example .env
 ```
-```env
+**update .env**
+```
 DB_CONNECTION=mysql
 DB_HOST=127.0.0.1
 DB_PORT=3306
@@ -40,8 +41,8 @@ DB_DATABASE="your_db"
 DB_USERNAME=root
 DB_PASSWORD="your_db_password"
 ```
-```phpunit.xml
-
+**update phpunit.xml**
+```
 <env name="DB_CONNECTION" value="mysql"/>
 <env name="DB_HOST" value="127.0.0.1"/>
 <env name="DB_PORT" value="3306"/>
@@ -49,7 +50,6 @@ DB_PASSWORD="your_db_password"
 <env name="DB_USERNAME" value="root"/>
 <env name="DB_PASSWORD" value="your_db_password"/>
 ```
-
 ---
 
 ### 3. Composer install
